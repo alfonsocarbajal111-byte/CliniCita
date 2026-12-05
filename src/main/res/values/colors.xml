@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta tomada del portal web de CliniCita -->
+    <color name="primary">#4D82BE</color>
+    <color name="primary_dark">#3A6BA3</color>
+    <color name="primary_container">#D6E6F7</color>
+    <color name="on_primary_container">#12304F</color>
+    <color name="fondo">#EEF4FB</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="texto">#1F2A37</color>
+    <color name="texto_suave">#6B7280</color>
+    <color name="exito">#2E7D32</color>
+    <color name="error">#C62828</color>
+    <color name="aviso">#E65100</color>
+</resources>
